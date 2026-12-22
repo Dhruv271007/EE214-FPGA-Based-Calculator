@@ -13,6 +13,8 @@
 
 *EE 214 · Digital Circuits Laboratory · IIT Bombay*
 
+<img src="images/calculator-hero.jpg" width="900" alt="Xen10 FPGA calculator hardware and seven-segment display demonstrations"/>
+
 </div>
 
 ---
