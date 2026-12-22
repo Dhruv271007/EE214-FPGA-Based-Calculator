@@ -1,0 +1,17 @@
+# Quartus generated output
+output_files/
+db/
+incremental_db/
+*.qws
+*.qsf.bak
+*.qpf.bak
+
+# Simulator generated files
+transcript
+vsim.wlf
+work/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
